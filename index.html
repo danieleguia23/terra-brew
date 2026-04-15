@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra Brew | Sustainable Coffee</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans">
+
+    <nav class="bg-white border-b border-stone-200 p-5 sticky top-0 z-50 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <img src="logo.png" alt="Terra Brew Logo" class="h-12 w-auto">
+            <span class="font-black text-xl tracking-tighter text-emerald-900 uppercase">Terra Brew</span>
+        </div>
+        <div class="space-x-8 text-sm font-bold uppercase tracking-widest">
+            <a href="#about" class="hover:text-emerald-700 transition">About</a>
+            <a href="#game" class="hover:text-emerald-700 transition font-black text-emerald-800 underline decoration-2">Play Game</a>
+            <a href="#faq" class="hover:text-emerald-700 transition">FAQ</a>
+        </div>
+    </nav>
+
+    <section id="about" class="py-24 px-6 text-center bg-emerald-50">
+        <h2 class="text-6xl font-black text-stone-900 mb-6 italic tracking-tighter">Sustainably Sourced. <br><span class="text-emerald-700 not-italic">Ethically Brewed.</span></h2>
+        <p class="max-w-2xl mx-auto text-lg text-stone-600 italic mb-8 leading-relaxed">
+            "Our mission is to provide the highest quality coffee while protecting our planet. We envision a future where every cup supports a thriving ecosystem and a fair wage for every farmer."
+        </p>
+        <div class="inline-block bg-emerald-800 text-white px-8 py-3 rounded-full font-bold shadow-lg uppercase text-xs tracking-widest">
+            WHAT MAKES US STAND OUT? 100% ZERO-WASTE OPERATIONS.
+        </div>
+    </section>
+
+    <section class="grid md:grid-cols-3 gap-0 border-y border-stone-200 bg-white text-center">
+        <div class="p-12 border-r border-stone-100 hover:bg-emerald-50 transition">
+            <h3 class="font-black text-xl mb-2 text-emerald-900">Artisan Roasts</h3>
+            <p class="text-stone-500 text-sm">Small-batch roasting that brings out the unique profile of every bean.</p>
+        </div>
+        <div class="p-12 border-r border-stone-100 hover:bg-emerald-50 transition">
+            <h3 class="font-black text-xl mb-2 text-emerald-900">Compostable Subscriptions</h3>
+            <p class="text-stone-500 text-sm">Freshly roasted beans delivered to your door in zero-plastic packaging.</p>
+        </div>
+        <div class="p-12 hover:bg-emerald-50 transition">
+            <h3 class="font-black text-xl mb-2 text-emerald-900">Coffee Workshops</h3>
+            <p class="text-stone-500 text-sm">Learn the science of the perfect pour-over from our master baristas.</p>
+        </div>
+    </section>
+
+    <section id="game" class="py-20 text-center bg-stone-100">
+        <h2 class="text-4xl font-black mb-2 uppercase text-emerald-900">The Terra Catch</h2>
+        <p class="mb-10 text-stone-500 font-mono text-sm uppercase tracking-widest">Catch the falling beans to save the brew!</p>
+        
+        <div class="relative inline-block border-[12px] border-emerald-900 rounded-3xl shadow-2xl overflow-hidden bg-white">
+            <canvas id="terraGame" width="400" height="500"></canvas>
+            <div id="scoreLabel" class="absolute top-4 right-6 text-emerald-700 font-black text-2xl font-mono">SCORE: 00</div>
+        </div>
+    </section>
+
+    <section id="faq" class="max-w-3xl mx-auto py-24 px-8">
+        <h2 class="text-3xl font-black mb-12 text-center uppercase tracking-tighter border-b-4 border-emerald-800 inline-block mx-auto">Common Questions</h2>
+        <div class="space-y-4">
+            <div class="p-6 bg-white border border-stone-200 rounded-xl shadow-sm hover:border-emerald-500 transition">
+                <p class="font-black text-emerald-800 mb-1">Where are your beans from?</p>
+                <p class="text-stone-600">We source directly from organic farms in Ethiopia, Colombia, and Vietnam.</p>
+            </div>
+            <div class="p-6 bg-white border border-stone-200 rounded-xl shadow-sm hover:border-emerald-500 transition">
+                <p class="font-black text-emerald-800 mb-1">Do you offer discounts for personal cups?</p>
+                <p class="text-stone-600">Yes! Bring your own mug and get 15% off any drink, any time.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-emerald-900 py-10 text-center text-emerald-200 text-sm uppercase font-bold tracking-widest">
+        &copy; 2026 Terra Brew // Midterm Project
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
